@@ -1,4 +1,5 @@
 import pygame
+print("init results:", pygame.init())
 from constants import *
 from player import Player
 def main():
@@ -11,6 +12,7 @@ def main():
      while True:
           screen.fill("black")
           player.draw(screen)
+          player.update(dt)
           pygame.display.flip()
           for event in pygame.event.get():
                if event.type == pygame.QUIT:
